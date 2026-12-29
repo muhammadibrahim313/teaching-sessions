@@ -22,7 +22,7 @@ Classes, workshops and talks on Python, data science and generative AI. Each one
 | Sep 2025 | [Building with advanced AI models](sessions/2025-09-voice-assistant) | Pakistan Engineering Council | Hassan Mehmood, Muhammad Ibrahim Qasmi | [1:14](https://www.youtube.com/watch?v=BGYUFq5274g), [0:41](https://www.youtube.com/watch?v=4gPhVVLUyEM) |
 | 2025 | [Python for Beginners](courses.md) | iCodeGuru | Team | |
 | Jan 2025 | [Data Structures and Algorithms](courses.md) | iCodeGuru | Team | |
-| Dec 2024 | [Start Your Data Science Journey](courses.md) | iCodeGuru | Team | 4 recordings |
+| Dec 2024 | [Start Your Data Science Journey](courses.md) | iCodeGuru | Team | |
 | Nov 2024 | [Machine learning workshop](sessions/2024-11-machine-learning-workshop) | Workshop | Muhammad Ibrahim Qasmi | |
 
 Talks are on [their own page](talks.md).
