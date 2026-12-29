@@ -13,9 +13,9 @@ Four Sunday workshops, 2 to 4 PM. [All materials](https://github.com/muhammadibr
 | 22 December | A full analysis, from raw data to insight | Muhammad Ibrahim Qasmi, Tayyab Sajjad |
 | 29 December | Preparing data for a model: missing values, outliers, scaling, encoding | Muhammad Ibrahim Qasmi, Muhammad Bilal |
 
-## Python Deep Dive, week 4
+## Python Deep Dive, November and December 2024
 
-I taught all five days of the last week: one project a day, ending online. [Full course](https://github.com/muhammadibrahim313/Python-Deep-Dive-Course)
+Four weeks, from the basics to apps that run online. Asim Khan and Ahmad Fakhar were the trainers of the first weeks. I led the last one: files and errors, apps with a GUI, Git, and putting projects online with Streamlit. [Full course](https://github.com/muhammadibrahim313/Python-Deep-Dive-Course)
 
 | Day | Lesson | Code |
 |---|---|---|
