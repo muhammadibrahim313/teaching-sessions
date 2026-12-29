@@ -1,6 +1,6 @@
 # Longer courses
 
-Volunteer courses at iCodeGuru. The lessons live in their own repos. This page says what each one covers and which lessons I taught. The recordings were on Facebook, which has deleted many of them, so the code and notes are what is left.
+Volunteer courses, most of them at iCodeGuru. The lessons live in their own repos. This page says what each one covers and which lessons I taught. The recordings were on Facebook, which has deleted many of them, so the code and notes are what is left.
 
 ## Start Your Data Science Journey, December 2024
 
