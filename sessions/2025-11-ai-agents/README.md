@@ -2,7 +2,7 @@
 
 **Higher Education Commission, Generative AI Training, module 5: What is an AI agent?** 17 November 2025
 
-Taught by Hassan Mehmood and Muhammad Ibrahim Qasmi. Ibrahim led the practical with n8n and CrewAI.
+Taught by Hassan Mehmood and Muhammad Ibrahim Qasmi, half each. Ibrahim led the practical with n8n and CrewAI. [Watch the class](https://www.youtube.com/watch?v=kHUx3yBPe6I) (2:05).
 
 ## What we built
 
@@ -32,4 +32,4 @@ A chatbot waits for your question. An agent gets a goal and the tools to reach i
 ## More
 
 - [Slides and LangGraph notebook](https://github.com/HassanMehmood413/GenAI-Session-AgenticAI), in Hassan's repo
-- All recordings of this course: [HEC Cohort 1 playlist](https://www.youtube.com/playlist?list=PL9YwHWTveiYZG4JJ2yBfJlr8okkto_jyN)
+- The rest of the course: [HEC Cohort 1 playlist](https://www.youtube.com/playlist?list=PL9YwHWTveiYZG4JJ2yBfJlr8okkto_jyN)
