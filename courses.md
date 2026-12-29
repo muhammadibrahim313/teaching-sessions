@@ -27,7 +27,7 @@ I taught all five days of the last week: one project a day, ending online. [Full
 
 ## Data Structures and Algorithms from Scratch, January and February 2025
 
-Six weeks, five evenings a week. Muhammad Bilal and Ahmad Fakhar taught, Tayyab Sajjad and I moderated. [Notes and recordings](https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch)
+Six weeks, five evenings a week. Muhammad Bilal and Ahmad Fakhar were the main trainers. Tayyab Sajjad and I moderated, and I also taught. [Notes and recordings](https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch)
 
 ## IELTS for fully funded scholarships, April and May 2026
 
