@@ -17,6 +17,7 @@ Classes, workshops and talks on Python, data science and generative AI. Each one
 
 | Date | Class | For | Trainers | Watch |
 |---|---|---|---|---|
+| Apr 2026 | [IELTS for scholarships](courses.md) | Online course | Hassan Mehmood, Muhammad Jawad, Muhammad Ibrahim Qasmi | [Plan](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) |
 | Nov 2025 | [AI agents that read your email](sessions/2025-11-ai-agents) | Higher Education Commission | Hassan Mehmood, Muhammad Ibrahim Qasmi | [2:05](https://www.youtube.com/watch?v=kHUx3yBPe6I) |
 | Sep 2025 | [From raw text to a fine-tuned model](sessions/2025-09-fine-tuning) | Pakistan Engineering Council | Muhammad Ibrahim Qasmi | [1:59](https://www.youtube.com/watch?v=k9wvxjB7Y-I) |
 | Sep 2025 | [Building with advanced AI models](sessions/2025-09-voice-assistant) | Pakistan Engineering Council | Hassan Mehmood, Muhammad Ibrahim Qasmi | [1:14](https://www.youtube.com/watch?v=BGYUFq5274g), [0:41](https://www.youtube.com/watch?v=4gPhVVLUyEM) |

@@ -29,6 +29,17 @@ I taught all five days of the last week: one project a day, ending online. [Full
 
 Six weeks, five evenings a week. Muhammad Bilal and Ahmad Fakhar taught, Tayyab Sajjad and I moderated. [Notes and recordings](https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch)
 
+## IELTS for fully funded scholarships, April and May 2026
+
+Five weeks, every weekday at 10 PM. Hassan Mehmood, Muhammad Jawad and I were the trainers. Ahmad Fakhar, Tayyab Sajjad and Muhammad Bilal moderated. [Plan, lectures and resources](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553)
+
+| Week | Topic |
+|---|---|
+| 1 | Listening, part by part |
+| 2 | Reading: the question types |
+| 3 | Writing: charts, band scores and a mock test |
+| 4 and 5 | More lectures, in the plan |
+
 ## Python for Beginners, 4-week bootcamp, 2025
 
 I was a trainer and a moderator, and taught the lesson on string methods in week 3. [Course plan](https://github.com/muhammadibrahim313/Python-for-beginners-bootcamp-iCodeGuru)
