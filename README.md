@@ -24,7 +24,7 @@ Classes, workshops and talks on Python, data science and generative AI. Each one
 | 2025 | [Python for Beginners](courses.md) | iCodeGuru | Team | |
 | Jan 2025 | [Data Structures and Algorithms](courses.md) | iCodeGuru | Team | |
 | Dec 2024 | [Start Your Data Science Journey](courses.md) | iCodeGuru | Team | |
-| Nov 2024 | [Machine learning workshop](sessions/2024-11-machine-learning-workshop) | Workshop | Muhammad Ibrahim Qasmi | |
+| Nov 2024 | [Machine learning workshop](sessions/2024-11-machine-learning-workshop) | iCodeGuru | Asim Khan, Muhammad Ibrahim Qasmi | |
 
 Talks are on [their own page](talks.md).
 

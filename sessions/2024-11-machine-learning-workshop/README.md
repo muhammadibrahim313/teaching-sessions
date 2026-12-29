@@ -1,6 +1,8 @@
 # Machine learning workshop: two projects
 
-**30 November 2024**
+**iCodeGuru, 30 November 2024**
+
+Taught by Asim Khan (the ideas) and Muhammad Ibrahim Qasmi (the hands-on part). 90 minutes.
 
 Two small projects that show the two questions machine learning answers most often.
 
