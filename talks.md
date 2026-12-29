@@ -6,7 +6,8 @@
 |---|---|---|
 | 2024 | Data Seekho, Data Fest 2024 | Keynote speaker |
 | | Data Seekho | [How to master Kaggle](https://www.youtube.com/watch?v=gAiWzB0RuLs) (video) |
-| 2025 | UET Lahore | Generative AI and AI agents |
+| Sep and Oct 2025 | UET Lahore, "Latest Trends in Technology 2025" | Generative AI and AI agents |
+| Sep and Oct 2025 | Information Technology University (ITU), with IEEE Women in Engineering and Women in STEM Pakistan | Generative AI, AI agents and workflows |
 
 ## Research from zero, in Urdu, 2026
 
