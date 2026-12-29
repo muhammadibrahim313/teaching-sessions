@@ -42,4 +42,4 @@ Five weeks, every weekday at 10 PM. Hassan Mehmood, Muhammad Jawad and I were th
 
 ## Python for Beginners, 4-week bootcamp, 2025
 
-I was a trainer and a moderator, and taught the lesson on string methods in week 3. [Course plan](https://github.com/muhammadibrahim313/Python-for-beginners-bootcamp-iCodeGuru)
+I was a trainer and a moderator, and taught two days in week 3, one of them on string methods. [Course plan](https://github.com/muhammadibrahim313/Python-for-beginners-bootcamp-iCodeGuru)
