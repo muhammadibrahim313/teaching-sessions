@@ -4,7 +4,7 @@
 
 | When | Where | Topic |
 |---|---|---|
-| 2024 | Data Seekho, Data Fest 2024 | Keynote speaker |
+| 21 Nov 2024 | Data Seekho, Data Fest 2024 | Kaggle mastery roadmap (keynote) |
 | | Data Seekho | [How to master Kaggle](https://www.youtube.com/watch?v=gAiWzB0RuLs) (video) |
 | Sep and Oct 2025 | UET Lahore, "Latest Trends in Technology 2025" | Generative AI and AI agents |
 | Sep and Oct 2025 | Information Technology University (ITU), with IEEE Women in Engineering and Women in STEM Pakistan | Generative AI, AI agents and workflows |
