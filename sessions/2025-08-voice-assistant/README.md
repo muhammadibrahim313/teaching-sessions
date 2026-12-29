@@ -1,6 +1,6 @@
 # Building with advanced AI models
 
-**Pakistan Engineering Council, Generative AI Course, Cohort 3, week 3, main session 1**
+**Pakistan Engineering Council, Generative AI Course, Cohort 3, week 3, main session 1.** 31 August 2025
 
 Taught by Hassan Mehmood (part 1) and Muhammad Ibrahim Qasmi (part 2).
 
@@ -39,7 +39,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-> The models here are from September 2025. If Groq says that a model is retired, pick a current one from [its list](https://console.groq.com/docs/models) and change the name in `app.py`.
+> The models here are from August 2025. If Groq says that a model is retired, pick a current one from [its list](https://console.groq.com/docs/models) and change the name in `app.py`.
 
 ## Files
 

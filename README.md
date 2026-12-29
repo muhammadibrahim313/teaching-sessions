@@ -6,7 +6,7 @@ Classes, workshops and talks on Python, data science and generative AI. Each one
 
 | I want to... | Open |
 |---|---|
-| build an app I can talk to | [Building with advanced AI models](sessions/2025-09-voice-assistant) |
+| build an app I can talk to | [Building with advanced AI models](sessions/2025-08-voice-assistant) |
 | train a language model on my own data | [From raw text to a fine-tuned model](sessions/2025-09-fine-tuning) |
 | let an AI agent sort my inbox, without code | [AI agents that read your email](sessions/2025-11-ai-agents) |
 | do my first machine learning project | [Machine learning workshop](sessions/2024-11-machine-learning-workshop) |
@@ -18,9 +18,9 @@ Classes, workshops and talks on Python, data science and generative AI. Each one
 | Date | Class | For | Trainers | Watch |
 |---|---|---|---|---|
 | Apr 2026 | [IELTS for scholarships](courses.md) | Online course | Hassan Mehmood, Muhammad Jawad, Muhammad Ibrahim Qasmi | [Plan](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) |
-| Nov 2025 | [AI agents that read your email](sessions/2025-11-ai-agents) | Higher Education Commission | Hassan Mehmood, Muhammad Ibrahim Qasmi | [2:05](https://www.youtube.com/watch?v=kHUx3yBPe6I) |
-| Sep 2025 | [From raw text to a fine-tuned model](sessions/2025-09-fine-tuning) | Pakistan Engineering Council | Muhammad Ibrahim Qasmi | [1:59](https://www.youtube.com/watch?v=k9wvxjB7Y-I) |
-| Sep 2025 | [Building with advanced AI models](sessions/2025-09-voice-assistant) | Pakistan Engineering Council | Hassan Mehmood, Muhammad Ibrahim Qasmi | [1:14](https://www.youtube.com/watch?v=BGYUFq5274g), [0:41](https://www.youtube.com/watch?v=4gPhVVLUyEM) |
+| 17 Nov 2025 | [AI agents that read your email](sessions/2025-11-ai-agents) | Higher Education Commission | Hassan Mehmood, Muhammad Ibrahim Qasmi | [2:05](https://www.youtube.com/watch?v=kHUx3yBPe6I) |
+| 1 Sep 2025 | [From raw text to a fine-tuned model](sessions/2025-09-fine-tuning) | Pakistan Engineering Council | Muhammad Ibrahim Qasmi, Hassan Mehmood | [1:59](https://www.youtube.com/watch?v=k9wvxjB7Y-I) |
+| 31 Aug 2025 | [Building with advanced AI models](sessions/2025-08-voice-assistant) | Pakistan Engineering Council | Hassan Mehmood, Muhammad Ibrahim Qasmi | [1:14](https://www.youtube.com/watch?v=BGYUFq5274g), [0:41](https://www.youtube.com/watch?v=4gPhVVLUyEM) |
 | 2025 | [Python for Beginners](courses.md) | iCodeGuru | Team | |
 | Jan 2025 | [Data Structures and Algorithms](courses.md) | iCodeGuru | Team | |
 | Dec 2024 | [Start Your Data Science Journey](courses.md) | iCodeGuru | Team | |

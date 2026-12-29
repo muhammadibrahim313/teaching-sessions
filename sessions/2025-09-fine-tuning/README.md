@@ -1,8 +1,8 @@
 # From raw text to a fine-tuned model
 
-**Pakistan Engineering Council, Generative AI Course, Cohort 3, week 3, main session 2**
+**Pakistan Engineering Council, Generative AI Course, Cohort 3, week 3, main session 2.** 1 September 2025
 
-Taught by Muhammad Ibrahim Qasmi. [Watch the class](https://www.youtube.com/watch?v=k9wvxjB7Y-I) (1:59).
+Led by Muhammad Ibrahim Qasmi, with Hassan Mehmood. [Watch the class](https://www.youtube.com/watch?v=k9wvxjB7Y-I) (1:59).
 
 ## The whole class in one picture
 
@@ -24,6 +24,8 @@ Why fine-tune? The model already knows English. You only teach it your task, so 
 1. Download the [IMDB dataset](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) (50,000 reviews) and upload it to Colab.
 2. Run [`01-clean-the-text.ipynb`](01-clean-the-text.ipynb). It cleans the first 5,000 reviews and saves them.
 3. Run [`02-fine-tune-the-model.ipynb`](02-fine-tune-the-model.ipynb) on a GPU. It reads the clean file, trains the model and lets you test your own sentences.
+
+People in the class reached 87%+ accuracy and put their own model on Hugging Face.
 
 **Challenge:** train it on reviews of something you know well. What does it get wrong?
 
