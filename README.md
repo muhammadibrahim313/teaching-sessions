@@ -1,1 +1,35 @@
-# teaching-sessions
+# Teaching sessions
+
+Classes, workshops and talks on Python, data science and generative AI. Each one has the recording, the code, and the steps to do it yourself.
+
+## Start here
+
+| I want to... | Open |
+|---|---|
+| build an app I can talk to | [Building with advanced AI models](sessions/2025-09-voice-assistant) |
+| train a language model on my own data | [From raw text to a fine-tuned model](sessions/2025-09-fine-tuning) |
+| let an AI agent sort my inbox, without code | [AI agents that read your email](sessions/2025-11-ai-agents) |
+| do my first machine learning project | [Machine learning workshop](sessions/2024-11-machine-learning-workshop) |
+| learn Python or data science step by step | [Longer courses](courses.md) |
+| write my first research paper | [Research lessons in Urdu](talks.md#research-from-zero-in-urdu-2026) |
+
+## All classes
+
+| Date | Class | For | Trainers | Watch |
+|---|---|---|---|---|
+| Nov 2025 | [AI agents that read your email](sessions/2025-11-ai-agents) | Higher Education Commission | Hassan Mehmood, Muhammad Ibrahim Qasmi | [Playlist](https://www.youtube.com/playlist?list=PL9YwHWTveiYZG4JJ2yBfJlr8okkto_jyN) |
+| Sep 2025 | [From raw text to a fine-tuned model](sessions/2025-09-fine-tuning) | Pakistan Engineering Council | Muhammad Ibrahim Qasmi | [1:59](https://www.youtube.com/watch?v=k9wvxjB7Y-I) |
+| Sep 2025 | [Building with advanced AI models](sessions/2025-09-voice-assistant) | Pakistan Engineering Council | Hassan Mehmood, Muhammad Ibrahim Qasmi | [1:14](https://www.youtube.com/watch?v=BGYUFq5274g), [0:41](https://www.youtube.com/watch?v=4gPhVVLUyEM) |
+| 2025 | [Python for Beginners](courses.md) | iCodeGuru | Team | |
+| Jan 2025 | [Data Structures and Algorithms](courses.md) | iCodeGuru | Team | |
+| Dec 2024 | [Start Your Data Science Journey](courses.md) | iCodeGuru | Team | 4 recordings |
+| Nov 2024 | [Machine learning workshop](sessions/2024-11-machine-learning-workshop) | Workshop | Muhammad Ibrahim Qasmi | |
+
+Talks are on [their own page](talks.md).
+
+## Trainers
+
+- [Muhammad Ibrahim Qasmi](https://ibrahimqasmi.com)
+- [Hassan Mehmood](https://www.hassan-mehmood.com)
+
+Taught with us? [Add your class](CONTRIBUTING.md).
