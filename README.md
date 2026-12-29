@@ -26,7 +26,7 @@ Classes, workshops and talks on Python, data science and generative AI. Each one
 | Dec 2024 | [Start Your Data Science Journey](courses.md) | iCodeGuru | Team | |
 | Nov 2024 | [Machine learning workshop](sessions/2024-11-machine-learning-workshop) | iCodeGuru | Asim Khan, Muhammad Ibrahim Qasmi | |
 
-Talks are on [their own page](talks.md).
+Talks are on [their own page](talks.md). Certificates, judging and other talks are in [my proof list](https://github.com/muhammadibrahim313/ai-builder-evidence/blob/main/teaching-and-judging.md).
 
 ## Trainers
 
