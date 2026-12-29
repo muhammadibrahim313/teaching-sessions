@@ -4,14 +4,14 @@ Volunteer courses, most of them at iCodeGuru. The lessons live in their own repo
 
 ## Start Your Data Science Journey, December 2024
 
-Four weekend workshops with a team. [All materials](https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey)
+Four Sunday workshops, 2 to 4 PM. [All materials](https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey)
 
-| Workshop | Topic |
-|---|---|
-| 1, 8 December | Exploring data with pandas |
-| 2 | Charts with Matplotlib and Seaborn |
-| 3, 22 December | A full analysis, from raw data to insight |
-| 4, 29 December | Preparing data for a model: missing values, outliers, scaling, encoding |
+| Date | Topic | Trainers |
+|---|---|---|
+| 8 December | Exploring data with pandas | Muhammad Ibrahim Qasmi, Asim Khan |
+| 15 December | Charts with Matplotlib and Seaborn, and a full project | Muhammad Ibrahim Qasmi, Asim Khan |
+| 22 December | A full analysis, from raw data to insight | Muhammad Ibrahim Qasmi, Tayyab Sajjad |
+| 29 December | Preparing data for a model: missing values, outliers, scaling, encoding | Muhammad Ibrahim Qasmi, Muhammad Bilal |
 
 ## Python Deep Dive, week 4
 
