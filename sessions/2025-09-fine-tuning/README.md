@@ -2,7 +2,7 @@
 
 **Pakistan Engineering Council, Generative AI Course, Cohort 3, week 3, main session 2.** 1 September 2025
 
-Led by Muhammad Ibrahim Qasmi, with Hassan Mehmood. [Watch the class](https://www.youtube.com/watch?v=k9wvxjB7Y-I) (1:59).
+Led by Muhammad Ibrahim Qasmi, with Hassan Mehmood. [Watch the class](https://www.youtube.com/watch?v=k9wvxjB7Y-I) (1:59) · [Slides](https://docs.google.com/presentation/d/1TEmqvzENlDClR8lWQ3naNp6eG4zYiJnK6x946FGuup4/edit?usp=sharing) · [The model from the class](https://huggingface.co/ibrahim313/my-imdb-sentiment-analyzer)
 
 ## The whole class in one picture
 
