@@ -25,6 +25,8 @@ Why fine-tune? The model already knows English. You only teach it your task, so 
 2. Run [`01-clean-the-text.ipynb`](01-clean-the-text.ipynb). It cleans the first 5,000 reviews and saves them.
 3. Run [`02-fine-tune-the-model.ipynb`](02-fine-tune-the-model.ipynb) on a GPU. It reads the clean file, trains the model and lets you test your own sentences.
 
+The same two notebooks are on Kaggle, ready to run: [cleaning the reviews](https://kaggle.ibrahimqasmi.com/code/imdb-50k-reviews-cleaning-tutorial-beginner-level) and [fine-tuning DistilBERT](https://kaggle.ibrahimqasmi.com/code/distilbert-fine-tuning-on-imdb-50k-nlp-tutorial).
+
 People in the class reached 87%+ accuracy and put their own model on Hugging Face.
 
 **Challenge:** train it on reviews of something you know well. What does it get wrong?
