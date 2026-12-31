@@ -2,6 +2,15 @@
 
 Volunteer courses, most of them at iCodeGuru. The lessons live in their own repos. This page says what each one covers and which lessons I taught. The recordings were on Facebook, which has deleted many of them, so the code and notes are what is left.
 
+## CodeStart, Python Foundations, December 2026
+
+A four-week course of BioSkillz for beginners, with eight sessions. I taught the last two. [Whole course](https://www.youtube.com/playlist?list=PLOMPeCDSq-kc) and [notes and exercises](https://github.com/YasirQurashi/bioskillz_codestart_batch_01)
+
+| Session | Topic | Watch | Code |
+|---|---|---|---|
+| 7 | NumPy and pandas: explore and clean data | [1:43](https://www.youtube.com/watch?v=wmUevNzP288) | [Notebooks](https://github.com/YasirQurashi/bioskillz_codestart_batch_01/tree/main/week_04) |
+| 8 | Git and GitHub: track a small project and push it | [1:29](https://www.youtube.com/watch?v=d5ui4u4qlUk) | |
+
 ## Start Your Data Science Journey, December 2024
 
 Four Sunday workshops, 2 to 4 PM. [All materials](https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey)

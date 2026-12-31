@@ -17,6 +17,7 @@ Classes, workshops and talks on Python, data science and generative AI. Each one
 
 | Date | Class | For | Trainers | Watch |
 |---|---|---|---|---|
+| Dec 2026 | [Python for beginners: NumPy, pandas, Git and GitHub](courses.md) | BioSkillz CodeStart | Muhammad Ibrahim Qasmi | [1:43](https://www.youtube.com/watch?v=wmUevNzP288), [1:29](https://www.youtube.com/watch?v=d5ui4u4qlUk) |
 | Apr 2026 | [IELTS for scholarships](courses.md) | iCodeGuru, online | Hassan Mehmood, Muhammad Jawad, Muhammad Ibrahim Qasmi | [Plan](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) |
 | 17 Nov 2025 | [AI agents that read your email](sessions/2025-11-ai-agents) | Higher Education Commission | Hassan Mehmood, Muhammad Ibrahim Qasmi | [2:05](https://www.youtube.com/watch?v=kHUx3yBPe6I) |
 | 1 Sep 2025 | [From raw text to a fine-tuned model](sessions/2025-09-fine-tuning) | Pakistan Engineering Council | Muhammad Ibrahim Qasmi, Hassan Mehmood | [1:59](https://www.youtube.com/watch?v=k9wvxjB7Y-I) |
